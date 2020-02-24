@@ -3,4 +3,4 @@
 Desarrollar el sitio web con HTML y CSS basado en el siguiente Wireframe.
 
 ## Wireframes
-* [Página Principal](Wireframe---Página-Principal)
+* [Página Principal](Wireframe-(Home))
