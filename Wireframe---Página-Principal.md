@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/una-eif506-disenoweb-master/lab1-html-layout/master/resources/home.png)
