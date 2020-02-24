@@ -7,3 +7,19 @@ Descargar PDF [Wireframes](https://github.com/una-eif506-disenoweb-master/lab1-h
 ## Wireframes
 * [Home](Wireframe-(Home))
 * [Groups](Wireframe-(Home))
+
+## Evaluar
+* HTML
+* Head and metadata
+* Text formatting
+* Navigation
+* Hyperlinks
+* Structure
+* Table
+* CSS
+* Selector
+* Cascade
+* Box Model
+* Web Fonts
+* Styling Boxes
+* CSS Layout
